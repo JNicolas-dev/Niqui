@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "275368206041",
+    "project_id": "niqui-8ec0a",
+    "storage_bucket": "niqui-8ec0a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275368206041:android:8ee433551f60a9a38be8c8",
+        "android_client_info": {
+          "package_name": "com.example.niqui"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0tSfuoM54Fc5OHKREL1lg4ywtYetwccI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
